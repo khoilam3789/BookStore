@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../**/*.ts';
+@source '../**/*.tsx';
+
+@theme {
+    --font-sans: 'Be Vietnam Pro', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --font-display: 'Merriweather', Georgia, Cambria, 'Times New Roman', serif;
+    
+    /* Vietinbank Brand Colors */
+    --color-primary: #004694;
+    --color-secondary: #288ad6;
+    --color-accent: #e30019;
+    --color-highlight: #faba00;
+}
+
+:root {
+    --store-primary: #0f6d4b;
+    --store-primary-dark: #0a4f36;
+    --store-accent: #f2b544;
+    --store-bg: #f5f2e9;
+}
+
+body {
+    background:
+        radial-gradient(circle at 8% 0%, rgba(242, 181, 68, 0.14), transparent 30%),
+        radial-gradient(circle at 100% 100%, rgba(15, 109, 75, 0.16), transparent 35%),
+        var(--store-bg);
+    color: #0f172a;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-display);
+}
+
+::selection {
+    background: rgba(15, 109, 75, 0.25);
+}
